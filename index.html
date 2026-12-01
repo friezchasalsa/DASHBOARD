@@ -6,7 +6,6 @@
 <title>Dashboard Kampanye Sujan Interior</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap">
 <link rel="stylesheet" href="style.css">
-
 </head>
 <body>
 <div class="wrap">
@@ -16,9 +15,9 @@
       <p class="sub">15–29 November 2026 · @sujanproject_official · anggaran Rp300.000</p>
     </div>
     <div class="seg" role="group" aria-label="Pilih versi iklan" id="ver">
-      <button data-v="all" aria-pressed="true">Semua versi</button>
-      <button data-v="A" aria-pressed="false">Versi A</button>
-      <button data-v="B" aria-pressed="false">Versi B</button>
+      <button data-v="all" aria-pressed="true">Semua Copywriting</button>
+      <button data-v="A" aria-pressed="false">Copywriting A</button>
+      <button data-v="B" aria-pressed="false">Copywriting B</button>
     </div>
   </div>
 
@@ -27,7 +26,7 @@
   <div class="grid">
     <div>
       <div class="card">
-        <h2>Perbandingan versi A dan B</h2>
+        <h2>Perbandingan Copywriting A dan B</h2>
         <p class="sub">Pilih ukuran yang ingin dibandingkan.</p>
         <div class="tabs" id="mt" role="group" aria-label="Pilih metrik"></div>
         <div id="chart"></div>
@@ -38,13 +37,19 @@
         <p class="sub" id="fsub"></p>
         <div id="funnel"></div>
       </div>
+      <div class="card">
+        <h2>Penjualan sebelum dan sesudah kampanye</h2>
+        <p class="sub" id="ssub"></p>
+        <div id="saleschart"></div>
+        <p class="note">Sebelum: pendapatan per bulan, kurang dari Rp40 juta. Sesudah: nilai 16 proyek dari kampanye, lebih dari Rp75 juta. Keduanya hanya berbentuk batas, jadi kenaikan sebenarnya bisa lebih besar. </p>
+      </div>
     </div>
     <div>
       <div class="card verdict">
         <h2>Hasil uji A/B</h2>
         <div class="copy a"><b>A:</b> “Wujudkan interior impian dengan desain custom!”</div>
         <div class="copy"><b>B:</b> “Bingung cari vendor custom interior? Ke sujan interior sekarang!”</div>
-        <p><b>Versi B unggul.</b> Dengan anggaran dan tayangan yang sama, B menghasilkan 394 chat dibanding 129 chat, dengan biaya per chat Rp381 dibanding Rp1.163.</p>
+        <p><b>Copywriting B unggul.</b> Dengan anggaran dan tayangan yang sama, B menghasilkan 394 chat dibanding 129 chat, dengan biaya per chat Rp381 dibanding Rp1.163.</p>
         <p class="note">Selisih signifikan secara statistik (uji z, p &lt; 0,001) pada CTR, chat per klik, dan chat per tayangan.</p>
       </div>
       <div class="card">
@@ -63,9 +68,36 @@
             <tr><td>Produksi</td><td class="n">1</td><td class="n">303</td><td class="n">2,0</td></tr>
           </tbody>
         </table></div>
-        <p class="note">Kolom angka dibaca sebagai views dan likes.</p>
+        <p class="note">Konten Before-after mendapatkan insight terbaik</p>
+      </div>
+      <div class="card">
+        <h2 class="gap">Rencana konten berikutnya</h2>
+        <ul class="tips">
+          <li><b>Hasil jadi atau before-after:</b> 1–2 kali seminggu, jadikan konten utama.</li>
+          <li><b>Testimoni:</b> ubah ulasan Google Maps jadi postingan atau Reels (minta izin customer).</li>
+          <li><b>Proses pengerjaan:</b> boleh tetap ada, tapi buat pendek dan buka dengan hook menarik agar tidak sepi tayangan.</li>
+          <li><b>Hiburan:</b> kurangi, karena likes-nya paling rendah. atau bisa ubah konsep hiburannya mengikuti trend sosmed</li>
+          <li><b>Setiap postingan</b> ditutup ajakan yang jelas: chat untuk konsultasi.</li>
+        </ul>
       </div>
     </div>
+  </div>
+  <div class="card">
+    <h2>Contoh caption</h2>
+    <p class="sub">Siap disalin dan disesuaikan dengan foto atau proyek yang diposting.</p>
+    <div class="capgrid">
+      <div class="cap" id="cap1"><b>Hasil jadi (pola pertanyaan)</b><span>Bingung cari kitchen set yang pas buat dapur kecil?
+Ini hasil kerja kami untuk ruangan yang terbatas, rapi dan tetap lega dipakai.
+Mau yang sesuai ukuran ruanganmu? Chat kami, dan custom sesukamu.</span><button type="button" data-c="cap1">Salin</button></div>
+      <div class="cap" id="cap2"><b>Before-after (pola budget)</b><span>Dari ruangan kosong jadi ruang yang siap dipakai. Geser untuk lihat hasilnya.
+Khawatir budget tidak cukup? Harga kami menyesuaikan kebutuhanmu.
+Chat kami untuk konsultasi.</span><button type="button" data-c="cap2">Salin</button></div>
+      <div class="cap" id="cap3"><b>Testimoni (pakai ulasan asli)</b><span>“Desainnya kekinian, hasilnya juga memuaskan. Ramah di kantong.”
+Terima kasih atas kepercayaannya. Mau interior seperti ini untuk rumah atau usahamu? Hubungi Sujan Interior sekarang yaa!</span><button type="button" data-c="cap3">Salin</button></div>
+      <div class="cap" id="cap4"><b>Proses (Reels pendek)</b><span>Penasaran gimana lemari custom dibuat dari nol sampai terpasang?
+Tonton prosesnya sampai akhir. Ingin dibuatkan yang sama? Ke Sujan Interior sekarang!</span><button type="button" data-c="cap4">Salin</button></div>
+    </div>
+    <p class="note">Contoh caption bisa kamu sesuaikan dengan foto dan proyek yang diposting.</p>
   </div>
   <p class="note">Sumber: Meta Ads Manager dan catatan klien. “Chat” berarti chat inquiry yang masuk. Nilai proyek lebih dari Rp75 juta, jadi ROAS yang tampil adalah angka minimum.</p>
 </div>

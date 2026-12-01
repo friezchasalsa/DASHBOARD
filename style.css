@@ -40,3 +40,13 @@ td.n,th.n{text-align:right}
 .copy{border-left:3px solid var(--b);padding-left:10px;color:var(--mut);font-size:.85rem;margin:6px 0}
 .copy.a{border-color:var(--a)}
 .note{color:var(--mut);font-size:.78rem}
+.tips{margin:8px 0;padding-left:18px;font-size:.85rem}
+.tips li{margin:5px 0}
+h2.gap{margin-top:14px}
+.capgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}
+@media (max-width:1000px){.capgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.capgrid{grid-template-columns:1fr}}
+.cap{display:flex;flex-direction:column;background:var(--soft);border-radius:8px;padding:10px 12px;font-size:.85rem}
+.cap b{display:block;margin-bottom:4px}
+.cap span{display:block;white-space:pre-line;flex:1}
+.cap button{align-self:flex-start;margin-top:8px;font:inherit;font-size:.75rem;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px;padding:3px 10px;cursor:pointer}
